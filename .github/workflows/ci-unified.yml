@@ -1,0 +1,8 @@
+name: UCQCS
+on:
+  push:
+    branches: [main, master]
+  pull_request:
+jobs:
+  ucqcs:
+    uses: g33ky00/.github/.github/workflows/ucqcs.yml@v4.14.1
